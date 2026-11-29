@@ -1,0 +1,36 @@
+{
+  "$comment": "Verbatim mirror. `md5` is as supplied by the source repository and is recorded for transport integrity only — it is not evidence of authenticity. Verify against `sha256`, which was computed locally from the downloaded bytes.",
+  "repo": "presacan-2024-humanembryo2",
+  "title": "HumanEmbryo2.0 — annotated images of human embryos, two-cell to blastocyst",
+  "repoDescription": "Annotated microscope images of human embryos at the two-cell, four-cell, eight-cell, morula and blastocyst stages — Presacan et al. 2024 — mirror of 10.5281/zenodo.14253170",
+  "sourceUrl": "https://doi.org/10.5281/zenodo.14253170",
+  "doi": "10.5281/zenodo.14253170",
+  "licence": "CC BY 4.0",
+  "spdxLicenceId": "CC-BY-4.0",
+  "attribution": "Presacan, Oriana; Dorobanțiu, Alexandru; Sharma, Akriti; Thambawita, Vajira; Stensen, Mette Haug; Iliceto, Mario; Riegler, Michael; Aldea, Alexandru.",
+  "citation": "Presacan O, Dorobanțiu A, Sharma A, et al. HumanEmbryo2.0. Zenodo (2024), doi:10.5281/zenodo.14253170.",
+  "modified": false,
+  "mirroredAt": "2026-11-29T12:10:14.219Z",
+  "sourceArticles": [
+    {
+      "id": 14253170,
+      "doi": "10.5281/zenodo.14253170",
+      "title": "HumanEmbryo2.0",
+      "licenceAtMirrorTime": "CC BY 4.0"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/HumanEmbryo2.0.zip",
+      "originalName": "HumanEmbryo2.0.zip",
+      "articleId": 14253170,
+      "size": 264557021,
+      "declaredSize": 264557021,
+      "sha256": "3563b3fdc80f2a4ab39c9aca180bac3a98c12b0ec52f40cb44e550da1e04fba3",
+      "md5": "5669b818c3f391c1042c091af3257df1",
+      "md5MatchedFigshare": true,
+      "releaseAsset": true,
+      "downloadUrl": "https://zenodo.org/api/records/14253170/files/HumanEmbryo2.0.zip/content"
+    }
+  ]
+}
